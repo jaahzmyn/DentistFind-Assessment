@@ -1,0 +1,101 @@
+/* --------------------
+   Dashboard Grid
+-------------------- */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+
+/* --------------------
+   Card Base
+-------------------- */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* --------------------
+   Card Status Borders
+-------------------- */
+.card--high {
+  border-left: 6px solid #22c55e; /* green */
+}
+
+.card--stable {
+  border-left: 6px solid #64748b; /* gray */
+}
+
+.card--risk {
+  border-left: 6px solid #ef4444; /* red */
+}
+
+/* --------------------
+   Header
+-------------------- */
+.card__header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.card__header span {
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+/* --------------------
+   Metrics Section
+-------------------- */
+.card__metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  gap: 8px;
+}
+
+.card__metrics strong {
+  font-size: 1.2rem;
+}
+
+/* --------------------
+   Trend Section
+-------------------- */
+.card__trend {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  height: 50px;
+}
+
+.trend-bar {
+  flex: 1;
+  background: #3b82f6;
+  border-radius: 4px 4px 0 0;
+}
+
+/* --------------------
+   Recommendations
+-------------------- */
+.card__recommendations h4 {
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+.card__recommendations ul {
+  padding-left: 18px;
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
